@@ -38,6 +38,7 @@ _NATIVE_MLA = {
     "thead": ("flash_mla",),
     "ascend": ("torch_npu",),
     "iluvatar": ("ixformer",),
+    "mthreads": ("flash_mla",),
 }
 
 
